@@ -2,7 +2,7 @@ import { createSlice, createAsyncThunk } from '@reduxjs/toolkit';
 import axios from 'axios';
 import Cookies from 'js-cookie';
 
-const API_BASE = 'http://localhost:8000/api/users';
+const API_BASE = 'https://test.anylab.co.in/api/users';
 
 // Async thunks
 export const signupUser = createAsyncThunk(

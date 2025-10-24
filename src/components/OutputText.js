@@ -136,7 +136,7 @@ const OutputText = () => {
     const existingUserId = userSession.getUserId();
     console.log('📋 Existing user ID for Output:', existingUserId);
     
-    const newSocket = io('http://localhost:8000', {
+    const newSocket = io('https://test.anylab.co.in', {
       auth: {
         userId: existingUserId
       }
